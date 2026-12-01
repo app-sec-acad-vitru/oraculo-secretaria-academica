@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-11-29T20:02:09.394526+00:00",
+  "checked_at": "2026-12-01T01:03:53.418585+00:00",
   "summary": {
     "sources_registered": 52,
-    "sources_verified": 19,
-    "changes_detected": 3,
-    "access_errors": 33,
+    "sources_verified": 20,
+    "changes_detected": 2,
+    "access_errors": 32,
     "recovered": 2
   },
   "sources": {
     "https://planalto.gov.br/ccivil_03/leis/l9394compilado.htm": {
       "name": "Planalto",
       "url": "https://planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
-      "checked_at": "2026-11-29T19:52:34.182049+00:00",
+      "checked_at": "2026-12-01T00:54:38.831971+00:00",
       "hash": "a1e1d3b4e8b7351a408aee19f8d21a313997e8c0caa51355916130a9ccb4e206",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9235.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9235.htm",
-      "checked_at": "2026-11-29T19:52:36.291015+00:00",
+      "checked_at": "2026-12-01T00:54:40.479007+00:00",
       "hash": "58bd30938021846c404d8ab733181e48490a325062c8916975f7d32e0f0c53ca",
       "status": 200
     },
@@ -46,28 +46,28 @@
     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?data=19%2F08%2F2022&jornal=515&pagina=52": {
       "name": "Imprensa Nacional / DOU",
       "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?data=19%2F08%2F2022&jornal=515&pagina=52",
-      "checked_at": "2026-11-29T19:53:40.739459+00:00",
+      "checked_at": "2026-12-01T00:55:34.263192+00:00",
       "hash": "4d28a44c99764041866003cc3e1a873337d161151bafcdb25c6759e4c6e12171",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
-      "checked_at": "2026-11-29T19:53:42.457158+00:00",
+      "checked_at": "2026-12-01T00:55:35.739469+00:00",
       "hash": "bc338f5d662d355be99c86e0a7059ba27ce5a508bd5962d0b967d5a154aab22b",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm",
-      "checked_at": "2026-11-29T19:53:44.639285+00:00",
+      "checked_at": "2026-12-01T00:55:36.685108+00:00",
       "hash": "2733960e5a7e2ad0212ff836f451669e7a37fcd50be38179e481cf7789ea82ef",
       "status": 200
     },
     "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm": {
       "name": "Planalto",
       "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm",
-      "checked_at": "2026-11-29T19:53:46.254544+00:00",
+      "checked_at": "2026-12-01T00:55:37.765889+00:00",
       "hash": "fd17360d764ff630d77a0a3f8f879cf64bfa58f17f70cddab74dc36a43aee7e2",
       "status": 200
     },
@@ -81,7 +81,7 @@
     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43": {
       "name": "Imprensa Nacional / DOU — Resolução CNE/CES nº 1/2018",
       "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43",
-      "checked_at": "2026-11-28T19:30:35.116605+00:00",
+      "checked_at": "2026-12-01T00:56:04.250186+00:00",
       "hash": "9c501f7fc1ab565ba230c30d56a6c2f5eb9c42385761532ed5d4962119539f8f",
       "status": 200
     },
@@ -95,7 +95,7 @@
     "https://www.ufabc.edu.br/images/servicos/parecer-cne-379-2004.pdf": {
       "name": "UFABC — cópia do Parecer CNE/CES nº 379/2004",
       "url": "https://www.ufabc.edu.br/images/servicos/parecer-cne-379-2004.pdf",
-      "checked_at": "2026-11-29T19:54:35.289190+00:00",
+      "checked_at": "2026-12-01T00:56:22.892114+00:00",
       "hash": "fe653f505463d0f8ab90be277e8e0ba15a4a5005f30606586125a5665bbd388c",
       "status": 200
     },
@@ -144,7 +144,7 @@
     "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm",
-      "checked_at": "2026-11-29T19:56:06.001456+00:00",
+      "checked_at": "2026-12-01T00:57:52.932207+00:00",
       "hash": "6ca83f3479cda69fe79d3c85cb88a45c8bff99f6d322f0489f6143fa8a02420f",
       "status": 200
     },
@@ -172,7 +172,7 @@
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
-      "checked_at": "2026-11-29T19:56:59.760020+00:00",
+      "checked_at": "2026-12-01T00:58:46.318073+00:00",
       "hash": "78b55ad5a3e4f8af234a3f4ff418b63a4bdb9db2d6dd2643ad8454c5cbc56de4",
       "status": 200
     },
@@ -193,14 +193,14 @@
     "https://mecnormas.mec.gov.br/pesquisa/detalhar/5186": {
       "name": "MEC Normas — Portaria MEC nº 506/2025 / Nova Política de EaD",
       "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/5186",
-      "checked_at": "2026-11-29T19:57:37.642938+00:00",
+      "checked_at": "2026-12-01T00:59:23.564647+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12603.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12603.htm",
-      "checked_at": "2026-11-29T19:57:40.524387+00:00",
+      "checked_at": "2026-12-01T00:59:24.514795+00:00",
       "hash": "a6f465261d4c28eb1426d6321e8239bba9bff8f285a68f4bcbf18215aa9cdc2a",
       "status": 200
     },
@@ -256,7 +256,7 @@
     "https://cfbm.gov.br/wp-content/uploads/2025/05/PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-DOU-Imprensa-Nacional.pdf": {
       "name": "DOU / MEC",
       "url": "https://cfbm.gov.br/wp-content/uploads/2025/05/PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-DOU-Imprensa-Nacional.pdf",
-      "checked_at": "2026-11-29T19:59:29.465410+00:00",
+      "checked_at": "2026-12-01T01:01:12.667756+00:00",
       "hash": "78d1231e85708165394a69d6369554c39969b398032ce55f5ecdf51322d4322e",
       "status": 200
     },
@@ -270,28 +270,28 @@
     "https://mecnormas.mec.gov.br/pesquisa/detalhar/7460": {
       "name": "MEC / referência normativa",
       "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/7460",
-      "checked_at": "2026-11-29T19:59:50.258859+00:00",
+      "checked_at": "2026-12-01T01:01:32.723346+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://mecnormas.mec.gov.br/pesquisa/?currentPage=1&exata=false&ordenacao=2&pageSize=10": {
       "name": "MEC Normas / INEP",
       "url": "https://mecnormas.mec.gov.br/pesquisa/?currentPage=1&exata=false&ordenacao=2&pageSize=10",
-      "checked_at": "2026-11-29T19:59:52.347594+00:00",
+      "checked_at": "2026-12-01T01:01:33.820739+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://www.abmes.org.br/legislacoes/detalhe/5654/portaria-inep-n-503-2026": {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5654/portaria-inep-n-503-2026",
-      "checked_at": "2026-11-29T19:59:53.902105+00:00",
+      "checked_at": "2026-12-01T01:01:35.295442+00:00",
       "hash": "ae29d74c329061abbece75f7f53c1d7d34b80b656638328dfe47bba9f43fcf39",
       "status": 200
     },
     "https://www.abmes.org.br/legislacoes/detalhe/5656/portaria-inep-n-147-2026": {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5656/portaria-inep-n-147-2026",
-      "checked_at": "2026-11-29T19:59:55.175899+00:00",
+      "checked_at": "2026-12-01T01:01:36.481733+00:00",
       "hash": "33eb3ade6d812b3425dcad5eae141f7a34482a5f5a472338bea7cdee85bbbcac",
       "status": 200
     },
@@ -312,21 +312,21 @@
     "https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-4-de-29-de-maio-de-2024-563084558": {
       "name": "Diário Oficial da União / CNE",
       "url": "https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-4-de-29-de-maio-de-2024-563084558",
-      "checked_at": "2026-11-29T20:00:21.664771+00:00",
-      "hash": "fe240184492a8c732a04787646adb3219b89257d3830488f3cb2443f0a3522bb",
+      "checked_at": "2026-12-01T01:02:06.023618+00:00",
+      "hash": "4c487194b06244454a0d9ed322c1c4a043552a1d856c9bf9a94181034fa51134",
       "status": 200
     },
     "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-70-de-24-de-janeiro-de-2025-609234299": {
       "name": "Diário Oficial da União",
       "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-70-de-24-de-janeiro-de-2025-609234299",
-      "checked_at": "2026-11-29T20:00:22.461444+00:00",
-      "hash": "d5cead64f7bd6cfdc35339afc9614e5634b3294871fd6be53520f65e8856e9d2",
+      "checked_at": "2026-12-01T01:02:07.653733+00:00",
+      "hash": "b84aea8b940750f94c92dea904ae528b130ad9d51f8be5e6d2107d45623832eb",
       "status": 200
     },
     "https://ufgd.edu.br/secao/srd/legislacoes": {
       "name": "UFGD — legislação de Registro de Diplomas",
       "url": "https://ufgd.edu.br/secao/srd/legislacoes",
-      "checked_at": "2026-11-26T21:00:09.353208+00:00",
+      "checked_at": "2026-12-01T01:02:09.413892+00:00",
       "hash": "1de9800ae6e7b0672401ac8e6f5ba9f2438bd6fa9af885d4e92d618db7e9d3f4",
       "status": 200
     },
@@ -374,27 +374,17 @@
     }
   },
   "classification_counts": {
-    "ato_normativo_candidato": 3,
+    "ato_normativo_candidato": 2,
     "orientacao_pagina": 0,
     "pagina_oficial": 0,
     "alteracao_normativa_confirmada": 0
   },
   "changes": [
     {
-      "name": "Diário Oficial da União",
-      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743",
-      "previous_hash": "cb6f2484c638303e24ddc1e9a87304ba32fc29995fe445a4d928a6d18218a287",
-      "current_hash": "8172f98e0458e90d1aebbad363587fd7764b07e14ad679b30f4114409718cd22",
-      "change_type": "ato_normativo_candidato",
-      "verification_status": "validacao_pendente",
-      "confirmed_normative_change": false,
-      "label": "ATO NORMATIVO — VALIDAÇÃO PENDENTE"
-    },
-    {
       "name": "Diário Oficial da União / CNE",
       "url": "https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-4-de-29-de-maio-de-2024-563084558",
-      "previous_hash": "fe17de2cfc67f90fb652d703139359f01e17891b77b9fc4987fa31e3686d9ae5",
-      "current_hash": "fe240184492a8c732a04787646adb3219b89257d3830488f3cb2443f0a3522bb",
+      "previous_hash": "fe240184492a8c732a04787646adb3219b89257d3830488f3cb2443f0a3522bb",
+      "current_hash": "4c487194b06244454a0d9ed322c1c4a043552a1d856c9bf9a94181034fa51134",
       "change_type": "ato_normativo_candidato",
       "verification_status": "validacao_pendente",
       "confirmed_normative_change": false,
@@ -403,8 +393,8 @@
     {
       "name": "Diário Oficial da União",
       "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-70-de-24-de-janeiro-de-2025-609234299",
-      "previous_hash": "1183b1ae24d63f857938232daf11f09779949305aef1408c5c6a1ee9d908ae9c",
-      "current_hash": "d5cead64f7bd6cfdc35339afc9614e5634b3294871fd6be53520f65e8856e9d2",
+      "previous_hash": "d5cead64f7bd6cfdc35339afc9614e5634b3294871fd6be53520f65e8856e9d2",
+      "current_hash": "b84aea8b940750f94c92dea904ae528b130ad9d51f8be5e6d2107d45623832eb",
       "change_type": "ato_normativo_candidato",
       "verification_status": "validacao_pendente",
       "confirmed_normative_change": false,
@@ -434,12 +424,6 @@
       "name": "CNE/MEC",
       "url": "https://www.gov.br/mec/pt-br/cne/pdf/normas-classificadas-por-assunto/extensao-na-educacao-superior-brasileira/rces007_18.pdf/view",
       "error": "URL Error: _ssl.c:1129: The handshake operation timed out",
-      "attempts": 2
-    },
-    {
-      "name": "Imprensa Nacional / DOU — Resolução CNE/CES nº 1/2018",
-      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43",
-      "error": "HTTP 502 - Bad Gateway",
       "attempts": 2
     },
     {
@@ -569,9 +553,9 @@
       "attempts": 2
     },
     {
-      "name": "UFGD — legislação de Registro de Diplomas",
-      "url": "https://ufgd.edu.br/secao/srd/legislacoes",
-      "error": "URL Error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)",
+      "name": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743",
+      "error": "HTTP 502 - Bad Gateway",
       "attempts": 2
     },
     {
@@ -613,12 +597,12 @@
   ],
   "recovered": [
     {
-      "name": "Diário Oficial da União",
-      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743"
+      "name": "Imprensa Nacional / DOU — Resolução CNE/CES nº 1/2018",
+      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43"
     },
     {
-      "name": "Diário Oficial da União",
-      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-70-de-24-de-janeiro-de-2025-609234299"
+      "name": "UFGD — legislação de Registro de Diplomas",
+      "url": "https://ufgd.edu.br/secao/srd/legislacoes"
     }
   ]
 }
