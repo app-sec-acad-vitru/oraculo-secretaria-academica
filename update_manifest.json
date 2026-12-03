@@ -25,16 +25,16 @@
     "Resultados Enade e portarias de divulgação",
     "Indicadores: Conceito Enade, IDD, CPC e IGC"
   ],
-  "verified_at": "2026-12-02T10:05:34.421909+00:00",
-  "last_weekly_check": "2026-12-02T10:05:34.421909+00:00",
+  "verified_at": "2026-12-03T14:28:47.402501+00:00",
+  "last_weekly_check": "2026-12-03T14:28:47.402501+00:00",
   "sources_registered": 52,
-  "sources_verified": 41,
-  "last_weekly_changes_detected": 19,
-  "last_weekly_access_errors": 11,
+  "sources_verified": 37,
+  "last_weekly_changes_detected": 13,
+  "last_weekly_access_errors": 15,
   "last_check": "2026-09-29T19:50:44.420088+00:00",
   "update_frequency": "diária",
   "schedule_cron": "0 12 * * *",
   "incremental_check": true,
-  "last_weekly_normative_candidates": 3,
+  "last_weekly_normative_candidates": 2,
   "last_weekly_normative_confirmed": 0
 }

@@ -1,10 +1,10 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-02T10:07:49.396298+00:00`
-- XMLs processados: **1989**
+- Execução: `2026-12-03T14:31:08.054611+00:00`
+- XMLs processados: **2087**
 - Candidatos de ato de curso: **0**
 - Fila de validação: **5**
-- Fora do escopo: **1984**
+- Fora do escopo: **2082**
 - Erros: **5**
 
 ## Candidatos de ato de curso
@@ -18,11 +18,11 @@ Nenhum candidato de ato de curso foi classificado.
 - Confiança: **55/100**
 - Número/ano: `636/2026`
 
-### 2. PORTARIA NA 636 - 25.11.2026
-- Tipo: **RENOVAÇÃO DE RECONHECIMENTO DE CURSO**
+### 2. PORTARIA NA 641 - 02.12.2026__IP
+- Tipo: **OUTRO**
 - Objeto: **OUTRO**
-- Confiança: **55/100**
-- Número/ano: `636/2026`
+- Confiança: **20/100**
+- Número/ano: `641/2026`
 
 ### 3. Sumula complementar 5 - outubro-
 - Tipo: **OUTRO**
@@ -36,8 +36,8 @@ Nenhum candidato de ato de curso foi classificado.
 - Confiança: **10/100**
 - Número/ano: `/None`
 
-### 5. 809 - Aprovacao_001
+### 5. PORTARIA NA 642 - 02.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **0/100**
-- Número/ano: `809/2026`
+- Número/ano: `642/2026`
