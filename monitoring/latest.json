@@ -1,32 +1,32 @@
 {
-  "checked_at": "2026-12-03T14:28:47.402501+00:00",
+  "checked_at": "2026-12-04T20:17:46.208712+00:00",
   "summary": {
     "sources_registered": 52,
-    "sources_verified": 37,
+    "sources_verified": 44,
     "changes_detected": 13,
-    "access_errors": 15,
-    "recovered": 2
+    "access_errors": 8,
+    "recovered": 8
   },
   "sources": {
     "https://planalto.gov.br/ccivil_03/leis/l9394compilado.htm": {
       "name": "Planalto",
       "url": "https://planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
-      "checked_at": "2026-12-03T14:23:49.655150+00:00",
+      "checked_at": "2026-12-04T20:15:14.993299+00:00",
       "hash": "a1e1d3b4e8b7351a408aee19f8d21a313997e8c0caa51355916130a9ccb4e206",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9235.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9235.htm",
-      "checked_at": "2026-12-03T14:23:51.754888+00:00",
+      "checked_at": "2026-12-04T20:15:16.743502+00:00",
       "hash": "58bd30938021846c404d8ab733181e48490a325062c8916975f7d32e0f0c53ca",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/diploma-digital": {
       "name": "MEC / Diploma Digital",
       "url": "https://www.gov.br/mec/pt-br/diploma-digital",
-      "checked_at": "2026-12-03T14:23:53.959713+00:00",
-      "hash": "56d90f75a6ee4f634909853ef6f62274eb2a62785ddd4ebd40afd0cf40ded0b1",
+      "checked_at": "2026-12-04T20:15:18.092950+00:00",
+      "hash": "6be70a9b13bd3d4f8800e39a65ec6db3a0c91b27e9ae9b3b878376526e7ea936",
       "status": 200
     },
     "https://www.gov.br/participamaisbrasil/ufsc-plano-de-desenvolvimento-institucional-2025-2029": {
@@ -39,7 +39,7 @@
     "https://www.gov.br/pt-br/noticias/educacao-e-pesquisa/2022/05/governo-federal-define-prazos-para-conversao-de-acervo-academico-para-o-meio-digital": {
       "name": "Governo Federal",
       "url": "https://www.gov.br/pt-br/noticias/educacao-e-pesquisa/2022/05/governo-federal-define-prazos-para-conversao-de-acervo-academico-para-o-meio-digital",
-      "checked_at": "2026-12-03T14:24:13.472163+00:00",
+      "checked_at": "2026-12-04T20:15:37.003185+00:00",
       "hash": "a1e321b97372123b26671a8624c6d81d5bb3bf709aeeed0c5e85d65750020781",
       "status": 200
     },
@@ -53,70 +53,70 @@
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
-      "checked_at": "2026-12-03T14:24:26.177498+00:00",
+      "checked_at": "2026-12-04T20:15:45.445682+00:00",
       "hash": "bc338f5d662d355be99c86e0a7059ba27ce5a508bd5962d0b967d5a154aab22b",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm",
-      "checked_at": "2026-12-03T14:24:27.152004+00:00",
+      "checked_at": "2026-12-04T20:15:46.107992+00:00",
       "hash": "2733960e5a7e2ad0212ff836f451669e7a37fcd50be38179e481cf7789ea82ef",
       "status": 200
     },
     "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm": {
       "name": "Planalto",
       "url": "https://planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm",
-      "checked_at": "2026-12-03T14:24:28.294321+00:00",
+      "checked_at": "2026-12-04T20:15:47.275322+00:00",
       "hash": "fd17360d764ff630d77a0a3f8f879cf64bfa58f17f70cddab74dc36a43aee7e2",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/cne/pdf/normas-classificadas-por-assunto/extensao-na-educacao-superior-brasileira/rces007_18.pdf/view": {
       "name": "CNE/MEC",
       "url": "https://www.gov.br/mec/pt-br/cne/pdf/normas-classificadas-por-assunto/extensao-na-educacao-superior-brasileira/rces007_18.pdf/view",
-      "checked_at": "2026-12-03T14:24:37.571849+00:00",
+      "checked_at": "2026-12-04T20:15:52.909137+00:00",
       "hash": "29c91569bf7b55412038b5a738f24df4236c038c1c410c8acfbee4ea314d5d0e",
       "status": 200
     },
     "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43": {
       "name": "Imprensa Nacional / DOU — Resolução CNE/CES nº 1/2018",
       "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=09%2F04%2F2018&jornal=515&pagina=43",
-      "checked_at": "2026-12-03T14:24:42.998035+00:00",
+      "checked_at": "2026-12-04T20:15:58.303333+00:00",
       "hash": "9c501f7fc1ab565ba230c30d56a6c2f5eb9c42385761532ed5d4962119539f8f",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/cobranca-de-taxas": {
       "name": "MEC / CNE",
       "url": "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/cobranca-de-taxas",
-      "checked_at": "2026-11-19T19:54:37.471857+00:00",
-      "hash": "09f2bdfb7cf8fca16296c679492d2858f516ca86b6bf9c4331427f5152a0b1ff",
+      "checked_at": "2026-12-04T20:16:04.374173+00:00",
+      "hash": "7280ef7339180927f6530030a0d4509637ecf073a37eea4c2e2023ad262cce4b",
       "status": 200
     },
     "https://www.ufabc.edu.br/images/servicos/parecer-cne-379-2004.pdf": {
       "name": "UFABC — cópia do Parecer CNE/CES nº 379/2004",
       "url": "https://www.ufabc.edu.br/images/servicos/parecer-cne-379-2004.pdf",
-      "checked_at": "2026-12-03T14:24:55.490545+00:00",
+      "checked_at": "2026-12-04T20:16:05.406654+00:00",
       "hash": "fe653f505463d0f8ab90be277e8e0ba15a4a5005f30606586125a5665bbd388c",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/diploma-digital/dados": {
       "name": "MEC — Diploma Digital",
       "url": "https://www.gov.br/mec/pt-br/diploma-digital/dados",
-      "checked_at": "2026-12-03T14:24:59.114044+00:00",
-      "hash": "d3abb982d139cda9fb69e5d82303b2a84c72f0d12bd9f8ab9e4cb288b80330e8",
+      "checked_at": "2026-12-04T20:16:07.748409+00:00",
+      "hash": "431a26163c0746a576d31985e2314623301745a8e9818c7a1a52744cb3125f4f",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024": {
       "name": "MEC / CNE",
       "url": "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024",
-      "checked_at": "2026-12-03T14:25:00.545788+00:00",
-      "hash": "a1a272a2c9a49e39f26646ce88dfdd01e38a05807411e7a33f384f3aa0f5182b",
+      "checked_at": "2026-12-04T20:16:08.687164+00:00",
+      "hash": "ecc5db4d4450ccbef3c1f4ace9e8cf5a4c0b6f0c60b7fbd9e64ecd995a6e37c1",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/cne/2025/marco/pcp005_25.pdf": {
       "name": "MEC / CNE",
       "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pcp005_25.pdf",
-      "checked_at": "2026-12-02T10:02:47.607918+00:00",
+      "checked_at": "2026-12-04T20:16:09.895864+00:00",
       "hash": "191519f1482894f1af03741a638cd14c98aa13bd47278d1dd610d53be1cab512",
       "status": 200
     },
@@ -130,56 +130,56 @@
     "https://www.gov.br/mec/pt-br/cne/2025/marco/pces220_25.pdf": {
       "name": "MEC / CNE",
       "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pces220_25.pdf",
-      "checked_at": "2026-12-02T10:02:56.516868+00:00",
+      "checked_at": "2026-12-04T20:16:17.658943+00:00",
       "hash": "feb3367f9b9639a8d6e61d8aa822facaafc2bc64e83416969bf321d2f142316f",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/cne/formacao-superior-para-a-docencia-na-educacao-basica": {
       "name": "MEC / CNE",
       "url": "https://www.gov.br/mec/pt-br/cne/formacao-superior-para-a-docencia-na-educacao-basica",
-      "checked_at": "2026-12-03T14:25:24.546738+00:00",
+      "checked_at": "2026-12-04T20:16:22.834326+00:00",
       "hash": "5f0dede9056e7ed9ef963661bad788a49c338f0514134a4af9e582e6468fdc13",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9870.htm",
-      "checked_at": "2026-12-03T14:25:25.504068+00:00",
+      "checked_at": "2026-12-04T20:16:23.503584+00:00",
       "hash": "6ca83f3479cda69fe79d3c85cb88a45c8bff99f6d322f0489f6143fa8a02420f",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/cronograma": {
       "name": "Inep",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/cronograma",
-      "checked_at": "2026-12-03T14:25:26.936585+00:00",
+      "checked_at": "2026-12-04T20:16:25.859097+00:00",
       "hash": "1bac4eb566389a27b2558a150c527a164b1b681b9559f64f541d1268a9bdbb15",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade": {
       "name": "Inep",
       "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade",
-      "checked_at": "2026-12-03T14:25:28.566239+00:00",
-      "hash": "9882628067dc45594efeff29e6c39e7620a0ecbbd972af1652a5104b7348867b",
+      "checked_at": "2026-12-04T20:16:26.959983+00:00",
+      "hash": "1975b096778fc26187502ba4658e559dfdfd63a38c52a78bd5887609841e08a9",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2026": {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2026",
-      "checked_at": "2026-12-03T14:25:30.928161+00:00",
+      "checked_at": "2026-12-04T20:16:28.041607+00:00",
       "hash": "b93acc6cf2f9ba6f69bc8e0085eb67ab3688c0d859d507cfc207e88249bb6edc",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12456.htm",
-      "checked_at": "2026-12-03T14:25:32.925166+00:00",
+      "checked_at": "2026-12-04T20:16:28.959306+00:00",
       "hash": "78b55ad5a3e4f8af234a3f4ff418b63a4bdb9db2d6dd2643ad8454c5cbc56de4",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/PORTARIAMECN381.pdf": {
       "name": "MEC",
       "url": "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/PORTARIAMECN381.pdf",
-      "checked_at": "2026-11-18T19:55:31.923128+00:00",
+      "checked_at": "2026-12-04T20:16:30.779857+00:00",
       "hash": "e9a4a47a72819f84444799dfd89c04b487dc14e0a7e6a1e410c824b9471b4d45",
       "status": 200
     },
@@ -193,56 +193,56 @@
     "https://mecnormas.mec.gov.br/pesquisa/detalhar/5186": {
       "name": "MEC Normas — Portaria MEC nº 506/2025 / Nova Política de EaD",
       "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/5186",
-      "checked_at": "2026-12-03T14:25:54.391085+00:00",
+      "checked_at": "2026-12-04T20:16:42.205893+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12603.htm": {
       "name": "Planalto",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12603.htm",
-      "checked_at": "2026-12-03T14:25:55.727624+00:00",
+      "checked_at": "2026-12-04T20:16:43.106045+00:00",
       "hash": "a6f465261d4c28eb1426d6321e8239bba9bff8f285a68f4bcbf18215aa9cdc2a",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/avaliacao-da-educacao-profissional-e-tecnologica/legislacao": {
       "name": "INEP — Legislação da Avaliação da EPT",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/avaliacao-da-educacao-profissional-e-tecnologica/legislacao",
-      "checked_at": "2026-12-02T10:03:42.712652+00:00",
-      "hash": "80d5725f93b8fb4846f3d8a82e901f7a26678f9a321e6d7a9f495b6eacbdbdde",
+      "checked_at": "2026-12-04T20:16:45.046143+00:00",
+      "hash": "e0212093b19f7c6eafdbaf1a0c84de538b7a908c2916bcbd82ded13e03580999",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/catalogos-nacionais-de-cursos/CNCT_catalogogerado2022_2023.pdf": {
       "name": "MEC — Catálogo Nacional de Cursos Técnicos (CNCT) — 4ª edição",
       "url": "https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/catalogos-nacionais-de-cursos/CNCT_catalogogerado2022_2023.pdf",
-      "checked_at": "2026-12-03T14:26:20.600247+00:00",
+      "checked_at": "2026-12-04T20:16:50.270765+00:00",
       "hash": "000d2930839921ca23e012bef19d32d45a289fe905f609048e94ad7ee07a0438",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/media/seb-1/pdf/MANUAL_SISTEC.pdf": {
       "name": "MEC — Manual do SISTEC",
       "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/MANUAL_SISTEC.pdf",
-      "checked_at": "2026-12-03T14:26:49.494403+00:00",
+      "checked_at": "2026-12-04T20:17:09.170333+00:00",
       "hash": "e7b2f89b6438ea7e58c4881fe839ff77937dabeae6104cf08bba60b98d64d55c",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/media/seb-1/pdf/rceb006_12_ED.pdf": {
       "name": "MEC/CNE — Resolução CNE/CEB nº 6/2012",
       "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/rceb006_12_ED.pdf",
-      "checked_at": "2026-12-03T14:26:50.520234+00:00",
+      "checked_at": "2026-12-04T20:17:09.899212+00:00",
       "hash": "1bfa6887777d8ab10ac8f1f5f351c5936c6242879e19b71ecd05af892a2816c7",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_ept_de_nivel_medio.pdf": {
       "name": "MEC",
       "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_ept_de_nivel_medio.pdf",
-      "checked_at": "2026-12-02T10:04:01.786762+00:00",
+      "checked_at": "2026-12-04T20:17:10.358505+00:00",
       "hash": "29b9b13b3c71474820ba8960d8e0d07b45bd047ac7205ace2d50cc54f7b3061d",
       "status": 200
     },
     "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_formacao_inicial_e_continuada.pdf": {
       "name": "MEC",
       "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_formacao_inicial_e_continuada.pdf",
-      "checked_at": "2026-12-02T10:04:02.844752+00:00",
+      "checked_at": "2026-12-04T20:17:10.807544+00:00",
       "hash": "a44dcd14902e9a1080da3d9696d5da81f943fb6d2d120df597a586b72111ce8a",
       "status": 200
     },
@@ -256,50 +256,50 @@
     "https://cfbm.gov.br/wp-content/uploads/2025/05/PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-DOU-Imprensa-Nacional.pdf": {
       "name": "DOU / MEC",
       "url": "https://cfbm.gov.br/wp-content/uploads/2025/05/PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-PORTARIA-MEC-No-378-DE-19-DE-MAIO-DE-2025-DOU-Imprensa-Nacional.pdf",
-      "checked_at": "2026-12-03T14:27:22.967897+00:00",
+      "checked_at": "2026-12-04T20:17:14.084904+00:00",
       "hash": "78d1231e85708165394a69d6369554c39969b398032ce55f5ecdf51322d4322e",
       "status": 200
     },
     "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab": {
       "name": "MEC/CAPES",
       "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab",
-      "checked_at": "2026-11-19T19:56:01.252250+00:00",
-      "hash": "aef05ab32265449c27a91e07b401d7cd7bae60803327ff93d836c6d394fabb81",
+      "checked_at": "2026-12-04T20:17:15.069618+00:00",
+      "hash": "b494cf909945cbebe574cc77ab6aa0b1d0a1e2b66d86c5d244943271d0073eee",
       "status": 200
     },
     "https://mecnormas.mec.gov.br/pesquisa/detalhar/7460": {
       "name": "MEC / referência normativa",
       "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/7460",
-      "checked_at": "2026-12-03T14:27:41.204516+00:00",
+      "checked_at": "2026-12-04T20:17:15.738893+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://mecnormas.mec.gov.br/pesquisa/?currentPage=1&exata=false&ordenacao=2&pageSize=10": {
       "name": "MEC Normas / INEP",
       "url": "https://mecnormas.mec.gov.br/pesquisa/?currentPage=1&exata=false&ordenacao=2&pageSize=10",
-      "checked_at": "2026-12-03T14:27:43.331125+00:00",
+      "checked_at": "2026-12-04T20:17:16.536752+00:00",
       "hash": "6368311302f28c87012fff230b303575eedaf6e452bc800a1ad3721a92551263",
       "status": 200
     },
     "https://www.abmes.org.br/legislacoes/detalhe/5654/portaria-inep-n-503-2026": {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5654/portaria-inep-n-503-2026",
-      "checked_at": "2026-12-03T14:27:45.561239+00:00",
-      "hash": "f8fa273f198bfcbe1bf74fd54f43b9a320c4f015b5b0de3754a02112c1e9a4b2",
+      "checked_at": "2026-12-04T20:17:17.473542+00:00",
+      "hash": "dfb0bcad38a66536b3030aa6c88eb39bdd887204cb74bd81b723c6d85571d3e4",
       "status": 200
     },
     "https://www.abmes.org.br/legislacoes/detalhe/5656/portaria-inep-n-147-2026": {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5656/portaria-inep-n-147-2026",
-      "checked_at": "2026-12-03T14:27:46.595057+00:00",
-      "hash": "0ebe6d16d63ac57e0fa90ab5bbe1b6a503b44772b84eaa345717a52a2e3af923",
+      "checked_at": "2026-12-04T20:17:18.178323+00:00",
+      "hash": "d1fe5c93b3c5ff6fdae708b0622e937350e52d91aa9105297502247512474163",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/comunicados": {
       "name": "Inep",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/comunicados",
-      "checked_at": "2026-12-03T14:27:49.821657+00:00",
-      "hash": "914ea0bd6f191ef1ee058a4cb1949c211b8c4ff6b89173eae50e512eaf0eb2ea",
+      "checked_at": "2026-12-04T20:17:20.410837+00:00",
+      "hash": "16e18c53e1deba0dd83144fab31516459c62112b864dd2bc2513a491175173ca",
       "status": 200
     },
     "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743": {
@@ -326,50 +326,50 @@
     "https://ufgd.edu.br/secao/srd/legislacoes": {
       "name": "UFGD — legislação de Registro de Diplomas",
       "url": "https://ufgd.edu.br/secao/srd/legislacoes",
-      "checked_at": "2026-12-03T14:28:18.779188+00:00",
+      "checked_at": "2026-12-04T20:17:38.490063+00:00",
       "hash": "1de9800ae6e7b0672401ac8e6f5ba9f2438bd6fa9af885d4e92d618db7e9d3f4",
       "status": 200
     },
     "https://www.gov.br/pt-br/servicos/solicitar-a-insercao-ou-a-correcao-de-dados-de-ato-regulatorio-de-ies-ou-curso": {
       "name": "Gov.br — MEC / e-MEC",
       "url": "https://www.gov.br/pt-br/servicos/solicitar-a-insercao-ou-a-correcao-de-dados-de-ato-regulatorio-de-ies-ou-curso",
-      "checked_at": "2026-12-03T14:28:29.286824+00:00",
-      "hash": "e0302cfad719b7cd258c2cb04f503817299210f3fb065f9cdcf6b851e7a15243",
+      "checked_at": "2026-12-04T20:17:39.295351+00:00",
+      "hash": "3cc910b66d4aa9309d9d19836a07ea48fe83fc1844d604674567627f0c08338c",
       "status": 200
     },
     "https://www.gov.br/pt-br/servicos/solicitar-reconhecimento-de-curso-de-graduacao-presencial": {
       "name": "Gov.br — MEC",
       "url": "https://www.gov.br/pt-br/servicos/solicitar-reconhecimento-de-curso-de-graduacao-presencial",
-      "checked_at": "2026-12-03T14:28:30.512739+00:00",
+      "checked_at": "2026-12-04T20:17:39.970615+00:00",
       "hash": "0ed56b23478142e780c1ae3056d9e560881dcfef9b9b096ae21d32d8207e9b3e",
       "status": 200
     },
     "https://www.gov.br/pt-br/servicos/solicitar-reconhecimento-de-curso-de-graduacao-ead": {
       "name": "Gov.br — MEC",
       "url": "https://www.gov.br/pt-br/servicos/solicitar-reconhecimento-de-curso-de-graduacao-ead",
-      "checked_at": "2026-12-03T14:28:31.535917+00:00",
+      "checked_at": "2026-12-04T20:17:40.650624+00:00",
       "hash": "581c0f0b136aacff1881d03766aec9276d8c022fd9488ce51db6f454e55159ca",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/indicadores-de-qualidade-da-educacao-superior": {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/indicadores-de-qualidade-da-educacao-superior",
-      "checked_at": "2026-12-03T14:28:34.804700+00:00",
-      "hash": "bb466a7d691178ae55ea23309bb17971c5212a3ecb6e536d41cf2a5287af2343",
+      "checked_at": "2026-12-04T20:17:43.143914+00:00",
+      "hash": "23146471bdef4efd74e3e68a5ec0375ab4316ff195ffdbd73ccd032766521ede",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2025": {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2025",
-      "checked_at": "2026-12-03T14:28:37.170056+00:00",
+      "checked_at": "2026-12-04T20:17:45.005393+00:00",
       "hash": "600caf88eed45e48dd515dab0f34c8d4fbe24ec26bdcae9a97692ad8f9817ee5",
       "status": 200
     },
     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade-bacharelado-e-superiores-de-tecnologia": {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade-bacharelado-e-superiores-de-tecnologia",
-      "checked_at": "2026-12-03T14:28:47.402133+00:00",
-      "hash": "a642dd3f1eaf7e69202ee6766b7f91b78ef30f2b3ebc6ca4201f3712e20060a5",
+      "checked_at": "2026-12-04T20:17:46.208291+00:00",
+      "hash": "1efa92ab66a39367a508cde0f487c380dd21d9c7c2a7105319a1d5f04b8b6a01",
       "status": 200
     }
   },
@@ -383,18 +383,18 @@
     {
       "name": "MEC / Diploma Digital",
       "url": "https://www.gov.br/mec/pt-br/diploma-digital",
-      "previous_hash": "878afcbde6f458b744e34e83fe3e74ab2063917c79ca274d4fa355d9c4c2bac2",
-      "current_hash": "56d90f75a6ee4f634909853ef6f62274eb2a62785ddd4ebd40afd0cf40ded0b1",
+      "previous_hash": "56d90f75a6ee4f634909853ef6f62274eb2a62785ddd4ebd40afd0cf40ded0b1",
+      "current_hash": "6be70a9b13bd3d4f8800e39a65ec6db3a0c91b27e9ae9b3b878376526e7ea936",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
       "label": "PÁGINA OFICIAL ATUALIZADA"
     },
     {
-      "name": "Governo Federal",
-      "url": "https://www.gov.br/pt-br/noticias/educacao-e-pesquisa/2022/05/governo-federal-define-prazos-para-conversao-de-acervo-academico-para-o-meio-digital",
-      "previous_hash": "dcad2cf1d1d529c02fb41ca93df88506f2699f99f13a06f554cd57b4fea06f7c",
-      "current_hash": "a1e321b97372123b26671a8624c6d81d5bb3bf709aeeed0c5e85d65750020781",
+      "name": "MEC / CNE",
+      "url": "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/cobranca-de-taxas",
+      "previous_hash": "09f2bdfb7cf8fca16296c679492d2858f516ca86b6bf9c4331427f5152a0b1ff",
+      "current_hash": "7280ef7339180927f6530030a0d4509637ecf073a37eea4c2e2023ad262cce4b",
       "change_type": "orientacao_pagina",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -403,8 +403,8 @@
     {
       "name": "MEC — Diploma Digital",
       "url": "https://www.gov.br/mec/pt-br/diploma-digital/dados",
-      "previous_hash": "294e55a591543016362e83f82f6e97760a40335fb5769419799e3b7a1a0a57d8",
-      "current_hash": "d3abb982d139cda9fb69e5d82303b2a84c72f0d12bd9f8ab9e4cb288b80330e8",
+      "previous_hash": "d3abb982d139cda9fb69e5d82303b2a84c72f0d12bd9f8ab9e4cb288b80330e8",
+      "current_hash": "431a26163c0746a576d31985e2314623301745a8e9818c7a1a52744cb3125f4f",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -412,19 +412,9 @@
     },
     {
       "name": "MEC / CNE",
-      "url": "https://www.gov.br/mec/pt-br/cne/formacao-superior-para-a-docencia-na-educacao-basica",
-      "previous_hash": "498415d6c0da6a246d697217c23ff83af35f948dff0d7379536597857ed452ef",
-      "current_hash": "5f0dede9056e7ed9ef963661bad788a49c338f0514134a4af9e582e6468fdc13",
-      "change_type": "orientacao_pagina",
-      "verification_status": "sem_confirmacao_normativa",
-      "confirmed_normative_change": false,
-      "label": "ORIENTAÇÃO/PÁGINA OFICIAL ATUALIZADA"
-    },
-    {
-      "name": "Inep",
-      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/cronograma",
-      "previous_hash": "3da2453bba94ff5968cb732243b9005ed07e3e19c152efa511f43bfb58dd58d5",
-      "current_hash": "1bac4eb566389a27b2558a150c527a164b1b681b9559f64f541d1268a9bdbb15",
+      "url": "https://www.gov.br/mec/pt-br/cne/resolucoes-cp-2024",
+      "previous_hash": "a1a272a2c9a49e39f26646ce88dfdd01e38a05807411e7a33f384f3aa0f5182b",
+      "current_hash": "ecc5db4d4450ccbef3c1f4ace9e8cf5a4c0b6f0c60b7fbd9e64ecd995a6e37c1",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -433,28 +423,38 @@
     {
       "name": "Inep",
       "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/exame-nacional-de-desempenho-dos-estudantes-enade",
-      "previous_hash": "003d8155b0ccb951bed6a7c836bb83ab8dcb8a2c66271854b48de27ce809879c",
-      "current_hash": "9882628067dc45594efeff29e6c39e7620a0ecbbd972af1652a5104b7348867b",
+      "previous_hash": "9882628067dc45594efeff29e6c39e7620a0ecbbd972af1652a5104b7348867b",
+      "current_hash": "1975b096778fc26187502ba4658e559dfdfd63a38c52a78bd5887609841e08a9",
       "change_type": "orientacao_pagina",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
       "label": "ORIENTAÇÃO/PÁGINA OFICIAL ATUALIZADA"
     },
     {
-      "name": "INEP",
-      "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2026",
-      "previous_hash": "b67a26f8781a31800268d987f8b7ec55564ae9bd8e870d540e296ca7cda7fdb8",
-      "current_hash": "b93acc6cf2f9ba6f69bc8e0085eb67ab3688c0d859d507cfc207e88249bb6edc",
+      "name": "INEP — Legislação da Avaliação da EPT",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/avaliacao-da-educacao-profissional-e-tecnologica/legislacao",
+      "previous_hash": "80d5725f93b8fb4846f3d8a82e901f7a26678f9a321e6d7a9f495b6eacbdbdde",
+      "current_hash": "e0212093b19f7c6eafdbaf1a0c84de538b7a908c2916bcbd82ded13e03580999",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
       "label": "PÁGINA OFICIAL ATUALIZADA"
     },
     {
+      "name": "MEC/CAPES",
+      "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab",
+      "previous_hash": "aef05ab32265449c27a91e07b401d7cd7bae60803327ff93d836c6d394fabb81",
+      "current_hash": "b494cf909945cbebe574cc77ab6aa0b1d0a1e2b66d86c5d244943271d0073eee",
+      "change_type": "orientacao_pagina",
+      "verification_status": "sem_confirmacao_normativa",
+      "confirmed_normative_change": false,
+      "label": "ORIENTAÇÃO/PÁGINA OFICIAL ATUALIZADA"
+    },
+    {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5654/portaria-inep-n-503-2026",
-      "previous_hash": "8079b5289bbffdd1b55e59f50066fdca154a7194269c8f8e61132a33c22a56c7",
-      "current_hash": "f8fa273f198bfcbe1bf74fd54f43b9a320c4f015b5b0de3754a02112c1e9a4b2",
+      "previous_hash": "f8fa273f198bfcbe1bf74fd54f43b9a320c4f015b5b0de3754a02112c1e9a4b2",
+      "current_hash": "dfb0bcad38a66536b3030aa6c88eb39bdd887204cb74bd81b723c6d85571d3e4",
       "change_type": "ato_normativo_candidato",
       "verification_status": "validacao_pendente",
       "confirmed_normative_change": false,
@@ -463,8 +463,8 @@
     {
       "name": "ABMES / referência da publicação no DOU",
       "url": "https://www.abmes.org.br/legislacoes/detalhe/5656/portaria-inep-n-147-2026",
-      "previous_hash": "57bd992974f65d15e44d4fcd8e2e7c0d37629089a1662fdcca8ffaf02dc19318",
-      "current_hash": "0ebe6d16d63ac57e0fa90ab5bbe1b6a503b44772b84eaa345717a52a2e3af923",
+      "previous_hash": "0ebe6d16d63ac57e0fa90ab5bbe1b6a503b44772b84eaa345717a52a2e3af923",
+      "current_hash": "d1fe5c93b3c5ff6fdae708b0622e937350e52d91aa9105297502247512474163",
       "change_type": "ato_normativo_candidato",
       "verification_status": "validacao_pendente",
       "confirmed_normative_change": false,
@@ -473,8 +473,18 @@
     {
       "name": "Inep",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes/comunicados",
-      "previous_hash": "0af8e92f4575ee21e9612dc1da00d96b6822ed27da7c453e6f5567ede7172796",
-      "current_hash": "914ea0bd6f191ef1ee058a4cb1949c211b8c4ff6b89173eae50e512eaf0eb2ea",
+      "previous_hash": "914ea0bd6f191ef1ee058a4cb1949c211b8c4ff6b89173eae50e512eaf0eb2ea",
+      "current_hash": "16e18c53e1deba0dd83144fab31516459c62112b864dd2bc2513a491175173ca",
+      "change_type": "pagina_oficial",
+      "verification_status": "sem_confirmacao_normativa",
+      "confirmed_normative_change": false,
+      "label": "PÁGINA OFICIAL ATUALIZADA"
+    },
+    {
+      "name": "Gov.br — MEC / e-MEC",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-a-insercao-ou-a-correcao-de-dados-de-ato-regulatorio-de-ies-ou-curso",
+      "previous_hash": "e0302cfad719b7cd258c2cb04f503817299210f3fb065f9cdcf6b851e7a15243",
+      "current_hash": "3cc910b66d4aa9309d9d19836a07ea48fe83fc1844d604674567627f0c08338c",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -483,18 +493,8 @@
     {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/indicadores-de-qualidade-da-educacao-superior",
-      "previous_hash": "5ba75ba9d953d0ded8164ba6e938fa9e38cf16fe9b6a2ecdf80b426f21f13e71",
-      "current_hash": "bb466a7d691178ae55ea23309bb17971c5212a3ecb6e536d41cf2a5287af2343",
-      "change_type": "pagina_oficial",
-      "verification_status": "sem_confirmacao_normativa",
-      "confirmed_normative_change": false,
-      "label": "PÁGINA OFICIAL ATUALIZADA"
-    },
-    {
-      "name": "INEP",
-      "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/indicadores-de-qualidade-da-educacao-superior/2025",
-      "previous_hash": "661bbd346d09d9a9532cfbc3683fdff531fe541c79b8ba4f28928f3df5c70e87",
-      "current_hash": "600caf88eed45e48dd515dab0f34c8d4fbe24ec26bdcae9a97692ad8f9817ee5",
+      "previous_hash": "bb466a7d691178ae55ea23309bb17971c5212a3ecb6e536d41cf2a5287af2343",
+      "current_hash": "23146471bdef4efd74e3e68a5ec0375ab4316ff195ffdbd73ccd032766521ede",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -503,8 +503,8 @@
     {
       "name": "INEP",
       "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enade-bacharelado-e-superiores-de-tecnologia",
-      "previous_hash": "dbe386c35601f7092249859670aaf60effc02f468c40c5f6fd78c55033bebd5e",
-      "current_hash": "a642dd3f1eaf7e69202ee6766b7f91b78ef30f2b3ebc6ca4201f3712e20060a5",
+      "previous_hash": "a642dd3f1eaf7e69202ee6766b7f91b78ef30f2b3ebc6ca4201f3712e20060a5",
+      "current_hash": "1efa92ab66a39367a508cde0f487c380dd21d9c7c2a7105319a1d5f04b8b6a01",
       "change_type": "pagina_oficial",
       "verification_status": "sem_confirmacao_normativa",
       "confirmed_normative_change": false,
@@ -521,19 +521,7 @@
     {
       "name": "Imprensa Nacional / DOU",
       "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?data=19%2F08%2F2022&jornal=515&pagina=52",
-      "error": "HTTP 502 - Bad Gateway",
-      "attempts": 2
-    },
-    {
-      "name": "MEC / CNE",
-      "url": "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/cobranca-de-taxas",
-      "error": "HTTP 429 - Too Many Requests",
-      "attempts": 2
-    },
-    {
-      "name": "MEC / CNE",
-      "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pcp005_25.pdf",
-      "error": "HTTP 429 - Too Many Requests",
+      "error": "HTTP 400 - Bad Request",
       "attempts": 2
     },
     {
@@ -543,39 +531,9 @@
       "attempts": 2
     },
     {
-      "name": "MEC / CNE",
-      "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pces220_25.pdf",
-      "error": "HTTP 429 - Too Many Requests",
-      "attempts": 2
-    },
-    {
-      "name": "MEC",
-      "url": "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/PORTARIAMECN381.pdf",
-      "error": "HTTP 429 - Too Many Requests",
-      "attempts": 2
-    },
-    {
       "name": "MEC",
       "url": "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/educacao-a-distancia/quais-os-formatos-de-oferta",
       "error": "HTTP 429 - Too Many Requests",
-      "attempts": 2
-    },
-    {
-      "name": "INEP — Legislação da Avaliação da EPT",
-      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/avaliacao-da-educacao-profissional-e-tecnologica/legislacao",
-      "error": "URL Error: [Errno 101] Network is unreachable",
-      "attempts": 2
-    },
-    {
-      "name": "MEC",
-      "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_ept_de_nivel_medio.pdf",
-      "error": "HTTP 429 - Too Many Requests",
-      "attempts": 2
-    },
-    {
-      "name": "MEC",
-      "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_formacao_inicial_e_continuada.pdf",
-      "error": "URL Error: [Errno 101] Network is unreachable",
       "attempts": 2
     },
     {
@@ -585,15 +543,15 @@
       "attempts": 2
     },
     {
-      "name": "MEC/CAPES",
-      "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab",
-      "error": "URL Error: [Errno 101] Network is unreachable",
+      "name": "Diário Oficial da União",
+      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743",
+      "error": "HTTP 404 - Not Found",
       "attempts": 2
     },
     {
-      "name": "Diário Oficial da União",
-      "url": "https://www.in.gov.br/en/web/dou/-/portaria-mec-n-795-de-25-de-novembro-de-2025-671017743",
-      "error": "HTTP 502 - Bad Gateway",
+      "name": "Diário Oficial da União / CNE",
+      "url": "https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-4-de-29-de-maio-de-2024-563084558",
+      "error": "HTTP 404 - Not Found",
       "attempts": 2
     },
     {
@@ -606,11 +564,35 @@
   "recovered": [
     {
       "name": "MEC / CNE",
-      "url": "https://www.gov.br/mec/pt-br/cne/formacao-superior-para-a-docencia-na-educacao-basica"
+      "url": "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/cobranca-de-taxas"
     },
     {
-      "name": "MEC — Manual do SISTEC",
-      "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/MANUAL_SISTEC.pdf"
+      "name": "MEC / CNE",
+      "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pcp005_25.pdf"
+    },
+    {
+      "name": "MEC / CNE",
+      "url": "https://www.gov.br/mec/pt-br/cne/2025/marco/pces220_25.pdf"
+    },
+    {
+      "name": "MEC",
+      "url": "https://www.gov.br/mec/pt-br/politica-regulacao-supervisao-educacao-superior/PORTARIAMECN381.pdf"
+    },
+    {
+      "name": "INEP — Legislação da Avaliação da EPT",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/avaliacao-da-educacao-profissional-e-tecnologica/legislacao"
+    },
+    {
+      "name": "MEC",
+      "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_ept_de_nivel_medio.pdf"
+    },
+    {
+      "name": "MEC",
+      "url": "https://www.gov.br/mec/pt-br/media/seb-1/pdf/ept/cursos_formacao_inicial_e_continuada.pdf"
+    },
+    {
+      "name": "MEC/CAPES",
+      "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/articulacao-e-inovacao-em-educacao-aberta/sistema-universidade-aberta-do-brasil/normativos-uab"
     }
   ]
 }
