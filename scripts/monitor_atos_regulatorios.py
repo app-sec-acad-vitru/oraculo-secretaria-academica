@@ -42,7 +42,6 @@ SECTIONS = ("DO1", "DO1E")
 DAYS_BACK = max(0, int(os.getenv("DAYS_BACK", "6")))  # 7 datas, incluindo hoje
 
 LOGIN_URL = "https://inlabs.in.gov.br/logar.php"
-ACCESS_URL = "https://inlabs.in.gov.br/acessar.php"
 DOWNLOAD_BASE = "https://inlabs.in.gov.br/index.php?p="
 
 HEADERS = {
@@ -167,41 +166,88 @@ def parse_date_list():
     return [now - timedelta(days=i) for i in range(DAYS_BACK + 1)]
 
 
+def login_failure_details(exc):
+    """Classifica falhas de acesso sem confundir indisponibilidade com senha inválida."""
+    status_code = getattr(getattr(exc, "response", None), "status_code", None)
+    message = str(exc)
+
+    if status_code == 404:
+        return {
+            "status": "endpoint_indisponivel",
+            "categoria": "endpoint_nao_encontrado",
+            "http_status": status_code,
+            "mensagem": message,
+        }
+    if status_code is not None and status_code >= 500:
+        return {
+            "status": "fonte_indisponivel",
+            "categoria": "erro_servidor",
+            "http_status": status_code,
+            "mensagem": message,
+        }
+    if status_code in (401, 403):
+        return {
+            "status": "credenciais_rejeitadas",
+            "categoria": "autenticacao_rejeitada",
+            "http_status": status_code,
+            "mensagem": message,
+        }
+    if isinstance(exc, requests.RequestException):
+        return {
+            "status": "erro_conexao",
+            "categoria": "falha_de_rede",
+            "http_status": status_code,
+            "mensagem": message,
+        }
+    if "Credenciais INLABS rejeitadas" in message or "senha incorreta" in norm(message):
+        return {
+            "status": "credenciais_rejeitadas",
+            "categoria": "autenticacao_rejeitada",
+            "http_status": status_code,
+            "mensagem": message,
+        }
+    return {
+        "status": "erro_login",
+        "categoria": "login_nao_confirmado",
+        "http_status": status_code,
+        "mensagem": message,
+    }
+
+
 def login(session: requests.Session):
+    """Autentica pelo endpoint oficial documentado no script da Imprensa Nacional.
+
+    O endpoint /acessar.php não faz parte do fluxo oficial de automação e
+    retornava HTTP 404. O fluxo oficial é POST direto em /logar.php e validação
+    do cookie inlabs_session_cookie.
+    """
     if not EMAIL or not PASSWORD:
         raise RuntimeError("INLABS_EMAIL/INLABS_PASSWORD não configurados.")
 
     session.headers.update(HEADERS)
-    session.get(ACCESS_URL, timeout=60)
-
-    payload = {
-        "email": EMAIL,
-        "password": PASSWORD,
-        "Origem": "736372697074",
-    }
-
-    r = session.post(
+    response = session.post(
         LOGIN_URL,
-        data=payload,
+        data={"email": EMAIL, "password": PASSWORD},
         headers={
-            "Referer": ACCESS_URL,
-            "Origin": "https://inlabs.in.gov.br",
+            "Content-Type": "application/x-www-form-urlencoded",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         },
         allow_redirects=True,
         timeout=60,
     )
+    response.raise_for_status()
 
-    n = norm(r.text or "")
-    if "este endereço de email não existe" in n or "senha incorreta" in n:
-        raise RuntimeError("Credenciais INLABS rejeitadas.")
-
-    if "sair" not in n or "minha conta" not in n:
+    cookie = session.cookies.get("inlabs_session_cookie")
+    if not cookie:
+        body = norm(response.text or "")
+        if "este endereço de email não existe" in body or "senha incorreta" in body:
+            raise RuntimeError("Credenciais INLABS rejeitadas.")
         raise RuntimeError(
-            f"Login INLABS não confirmado. final_url={r.url} status={r.status_code}"
+            "Login INLABS não confirmado: cookie de sessão não foi recebido "
+            f"(HTTP {response.status_code}; URL final: {response.url})."
         )
 
-    return r
-
+    return response
 
 def download_zip(session: requests.Session, date_obj, section: str):
     date_str = date_obj.strftime("%Y-%m-%d")
@@ -782,11 +828,16 @@ def main():
     try:
         login(session)
     except Exception as exc:
+        diagnostic = login_failure_details(exc)
         payload = {
             "version": "V10.9",
             "executed_at": datetime.now(timezone.utc).isoformat(),
-            "status": "erro_login",
-            "erro": str(exc),
+            "status": diagnostic["status"],
+            "categoria_erro": diagnostic["categoria"],
+            "http_status": diagnostic["http_status"],
+            "erro": diagnostic["mensagem"],
+            "radar_atualizado": False,
+            "nota": "Coleta INLABS interrompida antes da leitura dos arquivos. O Radar existente foi preservado.",
         }
         (MONITORING / "atos_validacao_v10_9.json").write_text(
             json.dumps(payload, ensure_ascii=False, indent=2),
