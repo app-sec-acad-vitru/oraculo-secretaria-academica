@@ -1,11 +1,11 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-06T19:53:31.842999+00:00`
-- XMLs processados: **2036**
+- Execução: `2026-12-08T01:15:17.598786+00:00`
+- XMLs processados: **2038**
 - Candidatos de ato de curso: **0**
 - Fila de validação: **8**
-- Fora do escopo: **2028**
-- Erros: **4**
+- Fora do escopo: **2030**
+- Erros: **5**
 
 ## Candidatos de ato de curso
 
