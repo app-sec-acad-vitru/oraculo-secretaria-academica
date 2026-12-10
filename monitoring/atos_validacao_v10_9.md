@@ -1,10 +1,10 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-08T23:04:43.231121+00:00`
-- XMLs processados: **2079**
+- Execução: `2026-12-10T02:22:33.052260+00:00`
+- XMLs processados: **2083**
 - Candidatos de ato de curso: **0**
-- Fila de validação: **8**
-- Fora do escopo: **2071**
+- Fila de validação: **6**
+- Fora do escopo: **2077**
 - Erros: **4**
 
 ## Candidatos de ato de curso
@@ -30,31 +30,19 @@ Nenhum candidato de ato de curso foi classificado.
 - Confiança: **20/100**
 - Número/ano: `641/2026`
 
-### 4. Sumula complementar 5 - outubro-
-- Tipo: **OUTRO**
-- Objeto: **PARECER/SÚMULA**
-- Confiança: **20/100**
-- Número/ano: `/None`
-
-### 5. Sumula complementar 6 - setembro
-- Tipo: **OUTRO**
-- Objeto: **PARECER/SÚMULA**
-- Confiança: **10/100**
-- Número/ano: `/None`
-
-### 6. IN_ITI_44_2026_DOC_ICP_15_03_DOU
+### 4. IN_ITI_44_2026_DOC_ICP_15_03_DOU
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **0/100**
 - Número/ano: `44/2026`
 
-### 7. PORTARIA NA 643 - 03.12.2026
+### 5. PORTARIA NA 643 - 03.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **0/100**
 - Número/ano: `643/2026`
 
-### 8. PORTARIA NA 642 - 02.12.2026
+### 6. PORTARIA NA 642 - 02.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **0/100**
