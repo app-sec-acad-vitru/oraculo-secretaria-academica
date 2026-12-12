@@ -1,10 +1,10 @@
 {
   "version": "V10.9",
-  "updated_at": "2026-12-11T05:15:40.512630+00:00",
+  "updated_at": "2026-12-12T05:04:13.137138+00:00",
   "status_coleta": "concluida_com_erros",
-  "total_atos": 37,
+  "total_atos": 38,
   "confirmados": 0,
-  "pendentes": 37,
+  "pendentes": 38,
   "atos": [
     {
       "id": "24657868",
@@ -678,7 +678,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=515&pagina=34",
       "fonte_conferencia": "",
       "trecho_evidencia": "INSTRUÇÃO NORMATIVA ITI Nº 44, DE 4 DE DEZEMBRO DE 2026 Aprova o documento Requisitos das Políticas de Assinatura Digital na ICP-Brasil - DOC-ICP-15.03. <p class=\"identifica\"><strong>INSTRUÇÃO NORMATIVA ITI Nº 44, DE 4 DE DEZEMBRO DE 2026</strong></p><p class=\"ementa\">Aprova o documento Requisitos das Políticas de Assinatura Digital na ICP-Brasil - DOC-ICP-15.03.</p><p>O DIRETOR-PRESIDENTE DO INSTITUTO NACIONAL DE TECNOLOGIA DA INFORMAÇÃO, no uso das atribuições que lhe foram conferidas pelo inciso VI do art. 13 do anexo I do Decreto nº 12.103, de 8 de julho de 2024, pelo art. 1º Resolução nº 33 do Comitê Gestor da ICP-Brasil, de 21 de outubro de 2004, e pelo art. 2º da Resolução nº 163 do Comitê Gestor da ICP-Brasil, de 17 de abril de 2020, resolve:</p><p>Art. 1º Esta Instrução Normativa aprova o documento Requisitos das Políticas de Assinatura Digital na ICP-Brasil - DOC-ICP-15.03, na forma do Anexo a este ato.</p><p>Art. 2º Ficam revogadas:</p><p>I - a Instrução Normativa ITI nº 03, de 12 de fevereiro de 2021;</p><p>II - a Instrução Normativa ITI nº 33, de 12 de junho de 2025; e</p><p>III - a Instrução Normativa ITI nº 34, de 17 de julho de 2025.</p><p>Art. 3º Esta Instrução Normativa entra em vigor na data de sua publicação.</p><p class=\"assina\">ENYLSON FLÁVIO MARTINEZ CAMOLESI</p><p>ANEXO</p><p>Infraestrutura de Chaves Públicas Brasileira</p><p><strong>REQUISITOS DAS POLÍTICAS DE ASSINATURA</strong></p><p><strong>DIGITAL NA ICP-BRASIL</strong></p><p><strong>DOC-ICP-15.03",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -703,7 +703,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=75",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 652, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 652, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista o Decreto n° 9.235, de 15 de dezembro de 2017, e as Portarias Normativas MEC n° 20 e nº 23, de 21 de dezembro de 2017, republicadas em 3 de setembro de 2018, bem como a Instrução Normativa SERES nº 1, de 17 de setembro de 2018, e considerando o disposto nos processos e-MEC listados na planilha anexa, resolve:</p><p>Art. 1º Ficam autorizados os cursos superiores de graduação constantes da tabela do Anexo desta Portaria, solicitados pelas Instituições de Educação Superior citadas, nos termos do disposto no art. 10 do Decreto nº 9.235, de 2017.</p><p>Parágrafo único. As autorizações a que se refere esta Portaria são válidas exclusivamente para os cursos ministrados nos endereços citados na tabela constante do Anexo desta Portaria.</p><p>Art. 2º As instituições citadas na tabela constante do Anexo desta Portaria deverão protocolar pedido de reconhecimento dos respectivos cursos, nos termos do disposto no art. 46 do Decreto nº 9.235, de 2017.</p><p>Art. 3º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Autorização de Cursos)</p><p /><p></p><table><tr /><tr><td rowspan=\"1\" colspan=\"1\"><p>Nº de Ordem</p></td><td rowspan=\"1\" c",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -728,7 +728,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=76",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 653, DE 09 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 653, DE 09 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto n° 11.691, de 5 de setembro de 2023, e tendo em vista o Decreto n° 9.235, de 15 de dezembro de 2017, e as Portarias Normativas MEC n° 20 e nº 23, de 21 de dezembro de 2017, republicadas em 3 de setembro de 2018, bem como a Instrução Normativa SERES nº 1, de 17 de setembro de 2018, e considerando o disposto nos processos e-MEC listados na tabela anexa, resolve:</p><p>Art. 1º Ficam indeferidos os pedidos de autorização para os cursos superiores de graduação constantes da tabela do Anexo desta Portaria, solicitados pelas Instituições de Educação Superior citadas, nos termos do disposto no art. 44 do Decreto nº 9.235, de 2017.</p><p>Art. 2º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Autorização de Cursos)</p><p></p><table><tr /><tr><td rowspan=\"1\" colspan=\"1\"><p>Nº de Ordem</p></td><td rowspan=\"1\" colspan=\"1\"><p>Registro e-MEC nº</p></td><td rowspan=\"1\" colspan=\"1\"><p>Curso</p></td><td rowspan=\"1\" colspan=\"1\"><p>Nº de vagas totais anuais</p></td><td rowspan=\"1\" colspan=\"1\"><p>Mantida</p></td><td rowspan=\"1\" colspan=\"1\"><p>Mantenedora</p></td><td rowspan=\"1\" colspan=\"1\"><p>Endereço de funcionamento do curso</p></td></tr><tr><td rowspan=\"1\" colspan=\"1\"><p>1</p></td><td ro",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -753,7 +753,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=77",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 654, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 654, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista o Decreto n° 9.235, de 15 de dezembro de 2017, e as Portarias Normativas n° 20 e nº 23, de 21 de dezembro de 2017, do Ministério da Educação, e considerando o disposto no(s) processo(s) e-MEC listado(s) na planilha anexa, resolve:</p><p>Art. 1º Fica(m) reconhecido(s) o(s) curso(s) superior(es) de graduação constante(s) da tabela do anexo desta Portaria, ministrado(s) pela(s) Instituição(ões) de Educação Superior citada(s), nos termos do disposto no art. 10, do Decreto nº 9.235/2017.</p><p>Art. 2º O reconhecimento a que se refere esta Portaria é válido exclusivamente para o curso ministrado no endereço citado na tabela constante do anexo.</p><p>Art. 3º O reconhecimento a que se refere esta Portaria é válido até o ciclo avaliativo seguinte.</p><p>Art. 4º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Reconhecimento de Cursos)</p><p /><p></p><table><tr /><tr><td rowspan=\"1\" colspan=\"1\"><p>Nº de Ordem</p></td><td rowspan=\"1\" colspan=\"1\"><p>Registro e-MEC nº</p></td><td rowspan=\"1\" colspan=\"1\"><p>Curso</p></td><td rowspan=\"1\" colspan=\"1\"><p>Nº de vagas totais anuais</p></td><td rowspan=\"1\" colspan=\"1\"><p>Mantida</p></td><td",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -778,7 +778,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=77",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 655, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 655, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista o Decreto n° 9.235, de 15 de dezembro de 2017, e as Portarias Normativas n° 20 e nº 23, de 21 de dezembro de 2017, do Ministério da Educação, e considerando o disposto no(s) processo(s) e-MEC listado(s) na planilha anexa, resolve:</p><p>Art. 1º Fica(m) reconhecido(s) o(s) curso(s) superior(es) de graduação constante(s) da tabela do anexo desta Portaria, ministrado(s) pela(s) Instituição(ões) de Educação Superior citada(s), nos termos do disposto no art. 10, do Decreto nº 9.235/2017.</p><p>Art. 2º O reconhecimento a que se refere esta Portaria é válido exclusivamente para o curso ministrado no endereço citado na tabela constante do anexo.</p><p>Art. 3º O reconhecimento a que se refere esta Portaria é válido até o ciclo avaliativo seguinte.</p><p>Art. 4º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Reconhecimento de Cursos)</p><p /><p></p><table><tr /><tr><td rowspan=\"1\" colspan=\"1\"><p>Nº de Ordem</p></td><td rowspan=\"1\" colspan=\"1\"><p>Registro e-MEC nº</p></td><td rowspan=\"1\" colspan=\"1\"><p>Curso</p></td><td rowspan=\"1\" colspan=\"1\"><p>Nº de vagas totais anuais</p></td><td rowspan=\"1\" colspan=\"1\"><p>Mantida</p></td><td",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -803,7 +803,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=78",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 656, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 656, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso das atribuições que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista os Decretos nº 9.235, de 15 de dezembro de 2017, e nº 12.456, de 19 de maio de 2025; as Portarias Normativas MEC nºs 20 e 23, de 21 de dezembro de 2017; a Portaria MEC nº 381, de 20 de maio de 2025; e conforme consta dos processos e-MEC listados na planilha anexa, resolve:</p><p>Art. 1º Fica(m) reconhecido(s) o(s) curso(s) superior(es) de graduação, no formato a distância, constante(s) da tabela do anexo desta Portaria, ministrado(s) pela(s) Instituição(ões) de Educação Superior citada(s), nos termos do disposto no art. 10, do Decreto nº 9.235, de 2017.</p><p>Art. 2º Os endereços utilizados para as atividades presenciais dos cursos de graduação, ofertados no formato a distância e neste ato reconhecidos, são, exclusivamente, aqueles constantes do Cadastro e-MEC, em conformidade com o art. 30 do Decreto nº 12.456, de 2025.</p><p>Art. 3º Nos termos do art. 10 § 3º do Decreto nº 9.235, de 2017, e dos artigos 37 a 42 da Portaria MEC nº 23, de 2017, o presente ato autorizativo é válido até o final do ciclo avaliativo ao qual cada curso pertence.</p><p>Art. 4º Esta Portaria entra em vigor na data de sua publicação</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Reconhecimento de ",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -828,7 +828,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 657, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 657, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista os Decretos n° 9.235, de 15 de dezembro de 2017, e nº 12.456, de 19 de maio de 2025; as Portarias Normativas MEC nºs 20 e 23, de 21 de dezembro de 2017; a Portaria MEC nº 381, de 20 de maio de 2025; e conforme consta dos processos e-MEC listados na planilha anexa, resolve:</p><p>Art. 1º Fica(m) reconhecidos, para fins de expedição e registro de diplomas, o(s) curso(s) superior(es) de graduação constante(s) da tabela do anexo desta Portaria, ministrado(s) pela(s) Instituição(ões) de Educação Superior citada(s), nos termos do disposto no art. 10, do Decreto nº 9.235/2017.</p><p>Art. 2º O reconhecimento a que se refere esta Portaria é válido exclusivamente para o curso ministrado no endereço citado na tabela constante do anexo.</p><p>Art. 3º Encerra-se, a pedido da(s) respectiva(s) instituição(ões), a oferta do(s) curso(s) reconhecido(s) por esta Portaria.</p><p>Art. 4º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Reconhecimento de Cursos)</p><p></p><table><tr /><tr><td rowspan=\"1\" colspan=\"1\"><p>Nº de Ordem</p></td><td rowspan=\"1\" colspan=\"1\"><p>Registro e-MEC nº</p></td><td rowspan=\"1\" colspan=\"1\"><p>Curso</p></td><td",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -853,7 +853,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA SERES/MEC Nº 659, DE 9 de dezembro de 2026 <p class=\"identifica\">PORTARIA SERES/MEC Nº 659, DE 9 de dezembro de 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, tendo em vista o disposto nos Decretos nº 9.235, de 15 de dezembro de 2017, e nº 12.456, de 19 de maio de 2025, nas Portarias Normativas MEC nºs 20 e 23, de 21 de dezembro de 2017, e nº 11, de 22 de junho de 2017, e considerando o que consta dos processos e?MEC relacionados na planilha anexa, resolve:</p><p>Art. 1º Ficam autorizados os cursos superiores de graduação, no formato a distância, relacionados no Anexo desta Portaria, com as respectivas vagas totais anuais, nos termos do disposto no art. 10 do Decreto nº 9.235, de 15 de dezembro de 2017.</p><p>Art. 2º Os endereços utilizados para a realização das atividades presenciais dos cursos de graduação ofertados no formato a distância são exclusivamente aqueles constantes do Cadastro e?MEC, nos termos do disposto no art. 3º do Decreto nº 12.456, de 19 de maio de 2025.</p><p>Art. 3º A(s) instituição(ões) de educação superior deverá(ão) solicitar o reconhecimento do(s) curso(s) ora autorizado(s), nos termos do disposto no art. 46 do Decreto nº 9.235, de 15 de dezembro de 2017.</p><p>Art. 4º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p><p class=\"anexo\">ANEXO (Autorização de Cursos EaD)</p><p /><p></p><table><t",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -878,7 +878,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=114",
       "fonte_conferencia": "",
       "trecho_evidencia": "PORTARIA Nº 1.255, DE 9 DE DEZEMBRO DE 2026 <p class=\"identifica\">PORTARIA Nº 1.255, DE 9 DE DEZEMBRO DE 2026</p><p>O REITOR DA UNIVERSIDADE FEDERAL DE LAVRAS, usando de suas atribuições legais e regimentais, considerando o que lhe confere o artigo 12 do Decreto-Lei nº 200, de 25/2/1967, o constante no Decreto nº 83.937, de 6/9/1979, no artigo 14 da Lei nº 9.784, de 29/1/1999, no Regimento Geral da UFLA e no Parecer nº 00189/2021/GAB/PFUFLA/PGF/AGU da Procuradoria Federal junto à UFLA, resolve:</p><p>Art. 1º Delegar competência ao Pró-Reitor de Pesquisa e Inovação, observada a legislação vigente, para praticar os seguintes atos:</p><p>I - assinar termos de concessão e aceitação de apoio financeiro, termos de outorgas, termos aditivos dos projetos de pesquisa do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), da Fundação de Amparo à Pesquisa do Estado de Minas Gerais (FAPEMIG) e demais agências de fomento à pesquisa, termos de cooperação, e termos de parcerias entre a Universidade Federal de Lavras (UFLA) e empresas partícipes, exigidos nos editais das agências de fomento, para submissão de projetos de pesquisa;</p><p>II - representar a UFLA nas questões referentes ao Patrimônio Genético junto ao CNPq;</p><p>III - assinar os documentos exigidos nos editais para submissão de projetos de pesquisa;</p><p>IV - assinar os instrumentos de concessão de recursos para o desenvolvimento de pesquisa;</p><p>V - assinar os termos de doação de bens destinados ao desenv",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -903,7 +903,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79",
       "fonte_conferencia": "",
       "trecho_evidencia": "Portaria SERES/MEC Nº 658, DE 9 DE DEZEMBRO DE 2026 <p class=\"identifica\">Portaria SERES/MEC Nº 658, DE 9 DE DEZEMBRO DE 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da competência que lhe foi conferida pelo Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista o Decreto nº 9.235, de 15 de dezembro de 2017, e a Portaria nº 23, de 21 de dezembro de 2017, republicada em 3 de setembro de 2018; considerando o disposto no Processo SEI nº 23000.060158/2026-81 (relacionado com o Processo e-MEC nº 202518921), resolve:</p><p>Art. 1º Fica aprovada a unificação de mantidas, conforme planilha anexa, na forma de aditamento ao ato de credenciamento ou recredenciamento, nos termos do Art. 43 da Portaria Normativa nº 23, de 21 de dezembro de 2017.</p><p>§ 1º A Instituição de Educação Superior incorporadora assume responsabilidade integral pelos cursos em funcionamento e regularmente autorizados nas instituições unificadas neste ato, garantindo a manutenção da qualidade de todos os registros acadêmicos, sem prejuízo para os alunos regularmente matriculados, além de assumir a responsabilidade formal a respeito dos processos e documentos em trâmite no sistema e-MEC.</p><p>§ 2º Declara-se extinta a Instituição de Educação Superior incorporada à Instituição incorporadora.</p><p>Art. 2º A Instituição de Educação Superior incorporadora deverá protocolar novo pedido de recredenciamento no próximo período de abertura do sistema e-MEC para o ato.</p><p>Art. 3º",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -928,23 +928,48 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=79",
       "fonte_conferencia": "",
       "trecho_evidencia": "Portaria SERES/MEC Nº 660, DE 9 DE dEZEMBRO DE 2026 <p class=\"identifica\">Portaria SERES/MEC Nº 660, DE 9 DE dEZEMBRO DE 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da competência que lhe foi conferida pelo Decreto nº 12.769, de 5 de dezembro de 2025, e tendo em vista o Decreto nº 9.235, de 15 de dezembro de 2017, e a Portaria nº 23, de 21 de dezembro de 2017, republicada em 3 de setembro de 2018; considerando o disposto no Processo SEI nº 23000.060158/2026-81 (relacionado com o Processo e-MEC nº 202615332), resolve:</p><p>Art. 1º Fica aprovada a unificação de mantidas, conforme planilha anexa, na forma de aditamento ao ato de credenciamento ou recredenciamento, nos termos do Art. 43 da Portaria Normativa nº 23, de 21 de dezembro de 2017.</p><p>§ 1º A Instituição de Educação Superior incorporadora assume responsabilidade integral pelos cursos em funcionamento e regularmente autorizados nas instituições unificadas neste ato, garantindo a manutenção da qualidade de todos os registros acadêmicos, sem prejuízo para os alunos regularmente matriculados, além de assumir a responsabilidade formal a respeito dos processos e documentos em trâmite no sistema e-MEC.</p><p>§ 2º Declara-se extinta a Instituição de Educação Superior incorporada à Instituição incorporadora.</p><p>Art. 2º A Instituição de Educação Superior incorporadora deverá protocolar novo pedido de recredenciamento no próximo período de abertura do sistema e-MEC para o ato.</p><p>Art. 3º",
-      "ultima_coleta": "2026-12-11T05:15:40.512630+00:00",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
+      "versao_parser": "V10.9"
+    },
+    {
+      "id": "24738239",
+      "confirmado": false,
+      "status": "Validação pendente",
+      "tipo_ato": "OUTRO",
+      "numero_ato": "4",
+      "ano": 2026,
+      "data_publicacao": "2026-12-11",
+      "ies": "",
+      "mantenedora": "",
+      "curso": "ppc, a composicao do corpo docente, a adequacao da infraestrutura ao formato de oferta, as politicas de integridade e protecao de dados, o atendimento aos disce",
+      "grau": "Tecnológico",
+      "modalidade": "EaD",
+      "local": "",
+      "vagas": "",
+      "codigo_emec": "",
+      "situacao": "autoriza",
+      "titulo": "RES CES 4-2026-Pos-graduacao Lat",
+      "confianca": 10,
+      "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=11",
+      "fonte_conferencia": "",
+      "trecho_evidencia": "RESOLUÇÃO CNE/CES Nº 4, DE 10 DE DEZEMBRO DE 2026 Estabelece diretrizes e normas para a oferta de cursos de pós-graduação lato sensu, denominados cursos de especialização, no âmbito do Sistema Federal de Educação Superior, conforme prevê o art. 39, § 3º, da Lei nº 9.394, de 20 de dezembro de 1996. <p class=\"identifica\">RESOLUÇÃO CNE/CES Nº 4, DE 10 DE DEZEMBRO DE 2026</p><p class=\"ementa\">Estabelece diretrizes e normas para a oferta de cursos de pós-graduação lato sensu, denominados cursos de especialização, no âmbito do Sistema Federal de Educação Superior, conforme prevê o art. 39, § 3º, da Lei nº 9.394, de 20 de dezembro de 1996.</p><p>A PRESIDENTE DA CÂMARA DE EDUCAÇÃO SUPERIOR DO CONSELHO NACIONAL DE EDUCAÇÃO, no uso das atribuições que lhe confere o art. 10, inciso VI, da Resolução CNE/CP nº 1, de 1º de dezembro de 2025, e tendo em vista o disposto no art. 9º, § 2º, alínea 'h', da Lei nº 4.024, de 20 de dezembro de 1961, com a redação dada pela Lei nº 9.131, de 24 de novembro de 1995, nos arts. 39, 40, 44 e 66 da Lei nº 9.394, de 20 de dezembro de 1996, no Decreto nº 9.235, de 15 de dezembro de 2017, e no Decreto nº 12.456, de 19 de maio de 2025, e em conformidade com o Parecer CNE/CES nº 464, de 8 de outubro de 2026, homologado por Despacho do Ministro de Estado da Educação, publicado no Diário Oficial da União - DOU de 9 de dezembro de 2026, Seção 1, pág. 81, resolve:</p><p>CAPÍTULO I</p><p>DISPOSIÇÕES GERAIS</p><p>Art. 1º Consideram-se cursos de pós-graduação lato se",
+      "ultima_coleta": "2026-12-12T05:04:13.137138+00:00",
       "versao_parser": "V10.9"
     }
   ],
   "diagnostico_coleta": {
-    "xmls_processados": 2080,
+    "xmls_processados": 2105,
     "candidatos_ato_de_curso": 7,
-    "fila_validacao": 4,
-    "erros": 5,
+    "fila_validacao": 5,
+    "erros": 4,
     "dias_consultados": [
+      "2026-12-12",
       "2026-12-11",
       "2026-12-10",
       "2026-12-09",
       "2026-12-08",
       "2026-12-07",
-      "2026-12-06",
-      "2026-12-05"
+      "2026-12-06"
     ],
     "secoes": [
       "DO1",

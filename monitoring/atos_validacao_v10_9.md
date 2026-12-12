@@ -1,11 +1,11 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-11T05:15:40.512630+00:00`
-- XMLs processados: **2080**
+- Execução: `2026-12-12T05:04:13.137138+00:00`
+- XMLs processados: **2105**
 - Candidatos de ato de curso: **7**
-- Fila de validação: **4**
-- Fora do escopo: **2069**
-- Erros: **5**
+- Fila de validação: **5**
+- Fora do escopo: **2093**
+- Erros: **4**
 
 ## Candidatos de ato de curso
 
@@ -114,13 +114,19 @@
 - Confiança: **20/100**
 - Número/ano: `660/2026`
 
-### 3. 1255
+### 3. RES CES 4-2026-Pos-graduacao Lat
+- Tipo: **OUTRO**
+- Objeto: **OUTRO**
+- Confiança: **10/100**
+- Número/ano: `4/2026`
+
+### 4. 1255
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `255/2026`
 
-### 4. IN_ITI_44_2026_DOC_ICP_15_03_DOU
+### 5. IN_ITI_44_2026_DOC_ICP_15_03_DOU
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **0/100**
