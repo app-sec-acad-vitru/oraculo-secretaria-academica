@@ -1,10 +1,10 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-15T09:26:50.832623+00:00`
-- XMLs processados: **2140**
+- Execução: `2026-12-16T05:34:50.397785+00:00`
+- XMLs processados: **1739**
 - Candidatos de ato de curso: **7**
-- Fila de validação: **8**
-- Fora do escopo: **2125**
+- Fila de validação: **11**
+- Fora do escopo: **1721**
 - Erros: **4**
 
 ## Candidatos de ato de curso
@@ -114,37 +114,55 @@
 - Confiança: **20/100**
 - Número/ano: `/None`
 
-### 3. PORTARIA NA 658 - 09.12.2026
+### 3. PORTARIA NA 663 - 15.12.2026
+- Tipo: **OUTRO**
+- Objeto: **OUTRO**
+- Confiança: **20/100**
+- Número/ano: `663/2026`
+
+### 4. PORTARIA NA 658 - 09.12.2026
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **20/100**
 - Número/ano: `658/2026`
 
-### 4. PORTARIA NA 660 - 09.12.2026
+### 5. PORTARIA NA 660 - 09.12.2026
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **20/100**
 - Número/ano: `660/2026`
 
-### 5. Sumula - Parecer CNE_CES 74_2026
+### 6. Sumula - Parecer CNE_CES 74_2026
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `74/2026`
 
-### 6. RES CES 4-2026-Pos-graduacao Lat
+### 7. RES CES 4-2026-Pos-graduacao Lat
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **10/100**
 - Número/ano: `4/2026`
 
-### 7. Despacho 8_dezembro-2026 Inaep
+### 8. Consulta Publica 04 2026 Inaep_d
+- Tipo: **OUTRO**
+- Objeto: **OUTRO**
+- Confiança: **0/100**
+- Número/ano: `4/2026`
+
+### 9. ATO PORTARIA NA 619 de 2026
+- Tipo: **OUTRO**
+- Objeto: **PROCEDIMENTAL**
+- Confiança: **0/100**
+- Número/ano: `619/2026`
+
+### 10. Despacho 8_dezembro-2026 Inaep
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **0/100**
 - Número/ano: `8/2026`
 
-### 8. 1255
+### 11. 1255
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
