@@ -1,10 +1,10 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-21T20:47:37.990272+00:00`
-- XMLs processados: **2320**
+- Execução: `2026-12-22T18:48:49.497179+00:00`
+- XMLs processados: **2371**
 - Candidatos de ato de curso: **10**
-- Fila de validação: **16**
-- Fora do escopo: **2294**
+- Fila de validação: **11**
+- Fora do escopo: **2350**
 - Erros: **4**
 
 ## Candidatos de ato de curso
@@ -165,74 +165,44 @@
 - Confiança: **35/100**
 - Número/ano: `667/2026`
 
-### 5. 1 Portarias nA 848 a 861 - Atos
-- Tipo: **OUTRO**
-- Objeto: **CAMPUS/UNIDADE**
-- Confiança: **30/100**
-- Número/ano: `848/2026`
-
-### 6. Retificacoes - 18_12_2026-format
+### 5. Retificacoes - 18_12_2026-format
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **20/100**
 - Número/ano: `/None`
 
-### 7. 1 Despachos - Atos do e-MEC de 1
-- Tipo: **OUTRO**
-- Objeto: **PARECER/SÚMULA**
-- Confiança: **20/100**
-- Número/ano: `/None`
-
-### 8. PORTARIA NA 663 - 15.12.2026
+### 6. PORTARIA NA 680 - 21.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
-- Confiança: **20/100**
-- Número/ano: `663/2026`
+- Confiança: **10/100**
+- Número/ano: `680/2026`
 
-### 9. Sumula complementar - novembro-f
+### 7. Sumula complementar - novembro-f
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `/None`
 
-### 10. Sumula - Parecer CNE_CES 209_202
+### 8. Sumula - Parecer CNE_CES 209_202
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `209/2026`
 
-### 11. Sumula - Parecer CNE_CES 74_2026
-- Tipo: **OUTRO**
-- Objeto: **PARECER/SÚMULA**
-- Confiança: **10/100**
-- Número/ano: `74/2026`
-
-### 12. PORTARIA NA 669 - 18.12.2026
+### 9. PORTARIA NA 669 - 18.12.2026
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `669/2026`
 
-### 13. Resolucao 193_2026 - Alterar REG
+### 10. Resolucao 193_2026 - Alterar REG
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `193/2026`
 
-### 14. Despacho do Diretor Presidente n
+### 11. Despacho do Diretor Presidente n
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **0/100**
 - Número/ano: `170-E/2026`
-
-### 15. Consulta Publica 04 2026 Inaep_d
-- Tipo: **OUTRO**
-- Objeto: **OUTRO**
-- Confiança: **0/100**
-- Número/ano: `4/2026`
-
-### 16. ATO PORTARIA NA 619 de 2026
-- Tipo: **OUTRO**
-- Objeto: **PROCEDIMENTAL**
-- Confiança: **0/100**
-- Número/ano: `619/2026`
