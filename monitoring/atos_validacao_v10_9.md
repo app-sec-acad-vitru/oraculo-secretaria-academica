@@ -1,11 +1,11 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-22T18:48:49.497179+00:00`
-- XMLs processados: **2371**
+- Execução: `2026-12-23T18:42:30.788232+00:00`
+- XMLs processados: **2575**
 - Candidatos de ato de curso: **10**
-- Fila de validação: **11**
-- Fora do escopo: **2350**
-- Erros: **4**
+- Fila de validação: **12**
+- Fora do escopo: **2553**
+- Erros: **3**
 
 ## Candidatos de ato de curso
 
@@ -165,43 +165,49 @@
 - Confiança: **35/100**
 - Número/ano: `667/2026`
 
-### 5. Retificacoes - 18_12_2026-format
+### 5. PORTARIA NA 681 - 22.12.2026
+- Tipo: **OUTRO**
+- Objeto: **CAMPUS/UNIDADE**
+- Confiança: **20/100**
+- Número/ano: `681/2026`
+
+### 6. Retificacoes - 18_12_2026-format
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **20/100**
 - Número/ano: `/None`
 
-### 6. PORTARIA NA 680 - 21.12.2026
+### 7. PORTARIA NA 680 - 21.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **10/100**
 - Número/ano: `680/2026`
 
-### 7. Sumula complementar - novembro-f
+### 8. Sumula complementar - novembro-f
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `/None`
 
-### 8. Sumula - Parecer CNE_CES 209_202
+### 9. Sumula - Parecer CNE_CES 209_202
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `209/2026`
 
-### 9. PORTARIA NA 669 - 18.12.2026
+### 10. PORTARIA NA 669 - 18.12.2026
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `669/2026`
 
-### 10. Resolucao 193_2026 - Alterar REG
+### 11. Resolucao 193_2026 - Alterar REG
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `193/2026`
 
-### 11. Despacho do Diretor Presidente n
+### 12. Despacho do Diretor Presidente n
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **0/100**
