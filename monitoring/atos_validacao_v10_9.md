@@ -1,10 +1,10 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-23T18:42:30.788232+00:00`
-- XMLs processados: **2575**
+- Execução: `2026-12-24T18:19:13.121402+00:00`
+- XMLs processados: **2493**
 - Candidatos de ato de curso: **10**
-- Fila de validação: **12**
-- Fora do escopo: **2553**
+- Fila de validação: **8**
+- Fora do escopo: **2475**
 - Erros: **3**
 
 ## Candidatos de ato de curso
@@ -141,74 +141,50 @@
 
 ## Fila de validação
 
-### 1. PORTARIA NA 664 - 16.12.2026
-- Tipo: **RENOVAÇÃO DE RECONHECIMENTO DE CURSO**
-- Objeto: **INSTITUCIONAL/IES**
-- Confiança: **35/100**
-- Número/ano: `664/2026`
-
-### 2. PORTARIA NA 665 - 16.12.2026
-- Tipo: **RENOVAÇÃO DE RECONHECIMENTO DE CURSO**
-- Objeto: **INSTITUCIONAL/IES**
-- Confiança: **35/100**
-- Número/ano: `665/2026`
-
-### 3. PORTARIA NA 666 - 16.12.2026
-- Tipo: **RENOVAÇÃO DE RECONHECIMENTO DE CURSO**
-- Objeto: **INSTITUCIONAL/IES**
-- Confiança: **35/100**
-- Número/ano: `666/2026`
-
-### 4. PORTARIA NA 667 - 16.12.2026
-- Tipo: **RENOVAÇÃO DE RECONHECIMENTO DE CURSO**
-- Objeto: **INSTITUCIONAL/IES**
-- Confiança: **35/100**
-- Número/ano: `667/2026`
-
-### 5. PORTARIA NA 681 - 22.12.2026
+### 1. PORTARIA NA 681 - 22.12.2026
 - Tipo: **OUTRO**
 - Objeto: **CAMPUS/UNIDADE**
 - Confiança: **20/100**
 - Número/ano: `681/2026`
 
-### 6. Retificacoes - 18_12_2026-format
+### 2. Retificacoes - 18_12_2026-format
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **20/100**
 - Número/ano: `/None`
 
-### 7. PORTARIA NA 680 - 21.12.2026
+### 3. PORTARIA NA 680 - 21.12.2026
 - Tipo: **OUTRO**
 - Objeto: **OUTRO**
 - Confiança: **10/100**
 - Número/ano: `680/2026`
 
-### 8. Sumula complementar - novembro-f
+### 4. Sumula complementar - novembro-f
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `/None`
 
-### 9. Sumula - Parecer CNE_CES 209_202
+### 5. Sumula - Parecer CNE_CES 209_202
 - Tipo: **OUTRO**
 - Objeto: **PARECER/SÚMULA**
 - Confiança: **10/100**
 - Número/ano: `209/2026`
 
-### 10. PORTARIA NA 669 - 18.12.2026
+### 6. RESUMO_TI_Voz_da_Floresta_DOU (3
+- Tipo: **OUTRO**
+- Objeto: **OUTRO**
+- Confiança: **0/100**
+- Número/ano: `408/2026`
+
+### 7. PORTARIA NA 669 - 18.12.2026
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `669/2026`
 
-### 11. Resolucao 193_2026 - Alterar REG
+### 8. Resolucao 193_2026 - Alterar REG
 - Tipo: **OUTRO**
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `193/2026`
-
-### 12. Despacho do Diretor Presidente n
-- Tipo: **OUTRO**
-- Objeto: **PARECER/SÚMULA**
-- Confiança: **0/100**
-- Número/ano: `170-E/2026`
