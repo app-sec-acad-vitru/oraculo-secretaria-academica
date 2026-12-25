@@ -1,11 +1,11 @@
 # Oráculo — V10.9 | Validação de Atos de Curso
 
-- Execução: `2026-12-24T18:19:13.121402+00:00`
-- XMLs processados: **2493**
+- Execução: `2026-12-25T18:20:20.863815+00:00`
+- XMLs processados: **2075**
 - Candidatos de ato de curso: **10**
-- Fila de validação: **8**
-- Fora do escopo: **2475**
-- Erros: **3**
+- Fila de validação: **7**
+- Fora do escopo: **2058**
+- Erros: **5**
 
 ## Candidatos de ato de curso
 
@@ -182,9 +182,3 @@
 - Objeto: **INSTITUCIONAL/IES**
 - Confiança: **0/100**
 - Número/ano: `669/2026`
-
-### 8. Resolucao 193_2026 - Alterar REG
-- Tipo: **OUTRO**
-- Objeto: **INSTITUCIONAL/IES**
-- Confiança: **0/100**
-- Número/ano: `193/2026`
