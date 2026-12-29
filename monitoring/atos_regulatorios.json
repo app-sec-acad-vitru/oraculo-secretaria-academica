@@ -1,6 +1,6 @@
 {
   "version": "V10.9",
-  "updated_at": "2026-12-28T22:00:50.151354+00:00",
+  "updated_at": "2026-12-29T19:38:17.193505+00:00",
   "status_coleta": "concluida_com_erros",
   "total_atos": 68,
   "confirmados": 0,
@@ -1678,7 +1678,7 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/12/2026&jornal=515&pagina=350",
       "fonte_conferencia": "",
       "trecho_evidencia": "Portaria SERES/MEC Nº 681, DE 22 DE DEZEMBRO DE 2026 <p class=\"identifica\">Portaria SERES/MEC Nº 681, DE 22 DE DEZEMBRO DE 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, tendo em vista o Decreto nº 9.235, de 15 de dezembro de 2017, a Lei nº 12.871, de 22 de outubro de 2013, a Portaria Normativa nº 15, de 2013, alterada pela Portaria MEC nº 770, de 22 de outubro de 2026, e considerando o disposto no processo SEI nº 23000.002514/2024-81 e no Parecer Final constante no processo e-MEC nº 202611849, resolve:</p><p>Art. 1º Fica autorizado o curso superior de graduação em Medicina (1738838), bacharelado, com 60 (sessenta) vagas totais anuais, pleiteado pela Universidade Federal de Uberlândia - UFU (17), mantida pela UNIVERSIDADE FEDERAL DE UBERLANDIA (9140), a ser ministrado no Campus Pontal, Rua Vinte, 1600, Tupã, Ituiutaba/MG.</p><p>Parágrafo único. A autorização a que se refere esta Portaria é válida exclusivamente para oferta do curso no endereço acima citado.</p><p>Art. 2º Esta Portaria entra em vigor na data de sua publicação.</p><p class=\"assina\">MARTA ABRAMO</p> Portaria SERES/MEC Nº 681, DE 22 DE DEZEMBRO DE 2026 <p class=\"identifica\">Portaria SERES/MEC Nº 681, DE 22 DE DEZEMBRO DE 2026</p><p>A SECRETÁRIA DE REGULAÇÃO E SUPERVISÃO DA EDUCAÇÃO SUPERIOR, no uso da atribuição que lhe confere o Decreto nº 12.769, de 5 de dezembro de 2025, tendo em vista o Decreto nº 9.23",
-      "ultima_coleta": "2026-12-28T22:00:50.151354+00:00",
+      "ultima_coleta": "2026-12-29T19:38:17.193505+00:00",
       "versao_parser": "V10.9"
     },
     {
@@ -1703,23 +1703,23 @@
       "fonte_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/12/2026&jornal=515&pagina=162",
       "fonte_conferencia": "",
       "trecho_evidencia": "DESPACHO DECISÓRIO Nº 408/2026 - COGAB-PRES/GAB-PRES/PRES-FUNAI <p class=\"identifica\">DESPACHO DECISÓRIO Nº 408/2026 - COGAB-PRES/GAB-PRES/PRES-FUNAI</p><p>Referência: 08620.000154/2023-19</p><p>Interessado: Povo Indígena Kokama</p><p>Assunto: Identificação e Delimitação da Terra Indígena Voz da Floresta (AM)</p><p>A PRESIDENTA DA FUNDAÇÃO NACIONAL DOS POVOS INDÍGENAS - FUNAI, no uso de suas atribuições legais e regulamentares, em conformidade com o § 7º do art. 2º do Decreto nº 1.775, de 8 de janeiro de 1996, e tendo em vista o Processo nº 08620.000154/2023-19, bem como o Resumo do Relatório Circunstanciado de Identificação e Delimitação da Terra Indígena Voz da Floresta (SEI nº 11142249), de autoria da antropóloga Tarsila dos Reis Menezes, o qual acolhe, diante das razões e justificativas apresentadas, resolve:</p><p>APROVAR as conclusões constantes do referido resumo, para, ao final, reconhecer os estudos de identificação e delimitação da Terra Indígena Voz da Floresta, situada no estado do Amazonas, de ocupação tradicional do povo Kokama, com superfície aproximada de 29.115 hectares e perímetro aproximado de 98.324 metros, localizada nos municípios de Fonte Boa e Jutaí, estado do Amazonas.</p><p class=\"assina\">LUCIA ALBERTA ANDRADE BARÉ</p><p class=\"anexo\">ANEXORESUMO DO RELATÓRIO CIRCUNSTANCIADO DE IDENTIFICAÇÃO E DELIMITAÇÃO DA TERRA INDÍGENA VOZ DA FLORESTA</p><p>Referência: Processo FUNAI nº 08620.000154/2023-19. Denominação: Terra Indígena Voz da Floresta. Superfície",
-      "ultima_coleta": "2026-12-28T22:00:50.151354+00:00",
+      "ultima_coleta": "2026-12-29T19:38:17.193505+00:00",
       "versao_parser": "V10.9"
     }
   ],
   "diagnostico_coleta": {
-    "xmls_processados": 1856,
+    "xmls_processados": 1735,
     "candidatos_ato_de_curso": 0,
-    "fila_validacao": 3,
+    "fila_validacao": 2,
     "erros": 6,
     "dias_consultados": [
+      "2026-12-29",
       "2026-12-28",
       "2026-12-27",
       "2026-12-26",
       "2026-12-25",
       "2026-12-24",
-      "2026-12-23",
-      "2026-12-22"
+      "2026-12-23"
     ],
     "secoes": [
       "DO1",
